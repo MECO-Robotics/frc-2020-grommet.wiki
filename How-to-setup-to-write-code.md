@@ -34,7 +34,7 @@ apt install openjdk-11-jdk-headless
 `
 
 > YOU DID IT! You've built your first MECO Java Project. You can find the compiled Java Archive (JAR) file that is actually loaded onto the robot in this folder in the the folder tree:
-
+![Goorm IDE Screenshot](https://github.com/MECO-Robotics/frc-2020-robot/raw/master/doc/goorm-ide-screenshot.png)
      
 ### Option 1 - Windows Laptop
 > _Under construction_
