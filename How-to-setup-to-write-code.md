@@ -12,7 +12,7 @@ An IDE is an application that helps you write, compile, run and test your code. 
 1. Use [Goorm](https://ide.goorm.io) in a web browser on ANY device with at least a 12" screen & a mouse. (_Recommended_) - This is best if you don't have a dedicated, decent windows laptop to yourself, or have a chromebook, mac, tablet, old laptop, etc.
 2. Use Visual Studio Code on a somewhat decent Windows laptop - This is the best option if you have a windows laptop that was made in the last 2 years.
 
-### Option 2 - Goorm
+### Option 1 - Goorm
 > NOTE: Do not do these steps until AFTER you have access to the code!
 1. Goto https://ide.goorm.io and create an account
 2. Create your first container(think of a container like a computer in the cloud) and change the following options:
@@ -36,6 +36,6 @@ apt install openjdk-11-jdk-headless
 > YOU DID IT! You've built your first MECO Java Project. You can find the compiled Java Archive (JAR) file that is actually loaded onto the robot in this folder in the the folder tree:
 ![Goorm IDE Screenshot](https://github.com/MECO-Robotics/frc-2020-robot/raw/master/doc/goorm-ide-screenshot.png)
      
-### Option 1 - Windows Laptop
+### Option 2 - Windows Laptop
 > _Under construction_
 
