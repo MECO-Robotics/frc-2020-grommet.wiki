@@ -25,13 +25,13 @@ An IDE is an application that helps you write, compile, run and test your code. 
 Congrats! you're container is running, and you should have a Ubuntu Linux command prompt that looks like `root@goorm:/workspace/...(master)# `. 
 
 4. Now, install the Java compiler (JDK) and runtime (JRE). After you enter each command, you may need to confirm install/update using "Y" and enter. 
-`
+```
 apt install openjdk-11-jdk-headless
-`
+```
 5. Build the project for the first time (takes a few minutes):
-`
+```
 ./gradlew build
-`
+```
 
 > YOU DID IT! You've built your first MECO Java Project. You can find the compiled Java Archive (JAR) file that is actually loaded onto the robot in this folder in the the folder tree:
 ![Goorm IDE Screenshot](https://github.com/MECO-Robotics/frc-2020-robot/raw/master/doc/goorm-ide-screenshot.png)
